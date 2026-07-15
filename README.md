@@ -249,7 +249,8 @@ out_df = pd.DataFrame(rscu_plot, columns=codon_labels, index=species_sorted)
 out_df.insert(0, 'Order', order_sorted)
 out_df.to_csv('RSCU_Data_Sorted.csv')
 
-#CLR-PCA
+
+# MARV-analysis-CLR-PCA
 import os
 import pandas as pd
 import numpy as np
@@ -300,7 +301,6 @@ PAL = {
     "bg"         : '#F7F9FC',
 }
 
-# Read data
 file_path = 'RSCU.xlsx'
 try:
     df = pd.read_excel(file_path)
@@ -336,7 +336,6 @@ def clr_transform(data):
 print("Performing CLR Transformation...")
 rscu_clr = clr_transform(rscu_data)
 
-# Perform PCA
 pca = PCA()
 pca_result = pca.fit_transform(rscu_clr)
 cumsum_var = np.cumsum(pca.explained_variance_ratio_)
@@ -439,7 +438,7 @@ print("ALL FILES SAVED SUCCESSFULLY WITH 300 DPI (ARIAL FONT)!")
 print("="*70)
 
 
-#ENC-GC3
+# MARV-analysis-ENC-GC3
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -553,7 +552,7 @@ print(f"✓ : {output_filename}")
 plt.show()
 
 
-#Evaluation of evolutionary selection pressure on CpG dinucleotides in MARV utilizing a null model
+# MARV-analysis- Evaluation of evolutionary selection pressure on CpG dinucleotides in MARV utilizing a null model
 import os
 import glob
 import numpy as np
@@ -685,7 +684,7 @@ print(f"\n🎉 : {output_file}")
 plt.show()
 
 
-#Evaluation of evolutionary selection pressure on CpG dinucleotides in MARV utilizing a null model
+# MARV-analysis-Null model
 
 import os
 import glob
