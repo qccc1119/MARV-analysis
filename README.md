@@ -577,7 +577,6 @@ def setup_font_env():
         plt.rcParams['font.family'] = 'sans-serif'
         plt.rcParams['font.sans-serif'] = ['Arial']
         plt.rcParams['axes.unicode_minus'] = False
-        # 【关键修复】：配置 mathtext 使用常规字体（Arial）渲染斜体
         plt.rcParams['mathtext.fontset'] = 'custom'
         plt.rcParams['mathtext.it'] = 'Arial:italic'
         plt.rcParams['mathtext.rm'] = 'Arial'
